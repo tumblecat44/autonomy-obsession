@@ -1,0 +1,10 @@
+{
+  "name": "autonomy-obsession",
+  "version": "1.0.0",
+  "description": "AI가 유저에게 기생하지 않도록 자율성 강박을 심는 플러그인. Stop/AskUserQuestion 훅으로 AI가 멈추거나 질문하기 전에 '진짜 내가 더 할 수 있는 게 없는가?' 자가 검열을 강제한다.",
+  "author": {
+    "name": "dgsw67"
+  },
+  "license": "MIT",
+  "keywords": ["autonomy", "self-reliance", "ai-agent", "hooks", "stop-hook"]
+}
