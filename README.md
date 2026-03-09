@@ -26,10 +26,10 @@ AI: (10가지 해석 생성 → 3개 프로토타입 → 최선의 결과 제시
 
 ```bash
 # 1. 마켓플레이스 등록 (GitHub repo URL)
-claude plugin marketplace add https://github.com/tumblecat44/autonomy-obsession
+/plugin marketplace add https://github.com/tumblecat44/autonomy-obsession
 
 # 2. 플러그인 설치
-claude plugin install autonomy-obsession
+/plugin install autonomy-obsession
 ```
 
 ## 작동 방식
