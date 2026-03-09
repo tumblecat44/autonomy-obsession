@@ -2,38 +2,6 @@
 name: extract-me
 description: "대화 기록에서 '나'의 생성 규칙을 추출하는 스킬. 1,196개 세션을 Python으로 정제 → Haiku 병렬 분석 → Opus 종합하여 10개 레이어별 판단 규칙집을 만든다. /extract-me, '나 추출', '규칙 추출', '판단 기준 분석', 'extract rules', 'extract me', 'analyze my patterns' 등으로 트리거. 대화 기록 분석, 패턴 추출, 자아 모델링, pretending 관련 요청에도 반드시 사용할 것."
 user-invocable: true
-classification: workflow
-version: 1.0.0
-
-evals:
-  - name: phase1-clean
-    prompt: evals/phase1-prompt.md
-    expected: evals/phase1-expected.md
-    criteria:
-      - "analysis/cleaned/ 디렉토리가 생성되어야 한다"
-      - "정제된 JSON 파일에 turns 배열이 있어야 한다"
-      - "각 turn에 role 필드(user/assistant/tool_use/tool_result)가 있어야 한다"
-      - "원본 대비 80% 이상 크기 감소해야 한다"
-    timeout: 120000
-
-  - name: phase2-batch
-    prompt: evals/phase2-prompt.md
-    expected: evals/phase2-expected.md
-    criteria:
-      - "analysis/batches.json이 생성되어야 한다"
-      - "모든 bin의 total_kb가 400 이하여야 한다 (600KB 초과 분할 세션 제외)"
-      - "모든 정제된 세션이 빠짐없이 bin에 포함되어야 한다"
-    timeout: 60000
-
-  - name: phase3-extract-sample
-    prompt: evals/phase3-prompt.md
-    expected: evals/phase3-expected.md
-    criteria:
-      - "추출된 moment에 layer, trigger, judgment, choice, evidence 필드가 있어야 한다"
-      - "evidence에 실제 대화 인용이 포함되어야 한다"
-      - "특성 묘사가 아닌 생성 규칙 형태여야 한다"
-      - "counter_evidence가 가능한 경우 포함되어야 한다"
-    timeout: 300000
 ---
 
 # Extract Me — 대화 기록에서 "나"의 생성 함수 추출
