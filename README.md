@@ -1,4 +1,4 @@
-# 🪞 Autonomy Obsession
+# Autonomy Obsession
 
 > "유저한테 기생하지 마라. 네가 더 할 수 있는 걸 먼저 해라."
 
@@ -25,11 +25,11 @@ AI: (10가지 해석 생성 → 3개 프로토타입 → 최선의 결과 제시
 ## 설치
 
 ```bash
-# 마켓플레이스 등록
-claude /plugin marketplace add /path/to/autonomy-obsession
+# 1. 마켓플레이스 등록 (GitHub repo URL)
+claude plugin marketplace add https://github.com/tumblecat44/autonomy-obsession
 
-# 플러그인 설치
-claude /plugin install autonomy-obsession@autonomy-obsession-dev
+# 2. 플러그인 설치
+claude plugin install autonomy-obsession
 ```
 
 ## 작동 방식
@@ -48,6 +48,13 @@ AI가 응답을 끝내려 할 때마다 5가지 체크리스트:
 AI가 질문하려 할 때 마찰 추가:
 - 필수 질문만 허용 (물리적 제약, 가치관 판단, 최종 피드백)
 - 불필요한 질문 차단 (해석 요청, 확인 요청, 정보 구걸)
+
+### Skills
+
+| 스킬 | 설명 |
+|------|------|
+| `/autonomy-config` | 플러그인 철학과 작동 원리 설명, 강도 조절 |
+| `/extract-me` | 대화 기록에서 "나"의 판단 규칙 추출 → AI가 질문 대신 판단하는 Skill 생성 |
 
 ## 철학
 
