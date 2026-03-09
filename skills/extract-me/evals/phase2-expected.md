@@ -1,0 +1,4 @@
+- analysis/batches.json 파일 존재
+- 모든 bin의 total_kb가 600 이하
+- 전체 정제된 세션 수와 bins 내 item 수 합이 일치
+- bin packing 전략이 first-fit-decreasing

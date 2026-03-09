@@ -1,0 +1,6 @@
+- analysis/moments/bin-000.yaml 파일 존재
+- 각 moment에 layer, trigger, judgment, choice, evidence 필드 존재
+- evidence에 실제 대화 텍스트 인용 포함
+- "미니멀 좋아함" 같은 특성 묘사가 아닌, 조건부 생성 규칙 형태
+- counter_evidence 필드가 가능한 경우 포함
+- 빈 배열이 아닌 최소 1개 이상의 moment 추출

@@ -1,0 +1,5 @@
+- analysis/cleaned/ 에 프로젝트별 하위 디렉토리 존재
+- 각 JSON 파일에 session_id, project, turns 필드 존재
+- turns 배열의 각 항목에 role 필드 존재 (user/assistant/tool_use/tool_result 중 하나)
+- 원본 대비 80% 이상 크기 감소
+- 대화 내용이 있는 세션은 빠짐없이 정제됨
