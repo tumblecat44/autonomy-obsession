@@ -1,7 +1,7 @@
 {
   "name": "autonomy-obsession",
-  "version": "1.0.0",
-  "description": "AI가 유저에게 기생하지 않도록 자율성 강박을 심는 플러그인. Stop/AskUserQuestion 훅으로 AI가 멈추거나 질문하기 전에 '진짜 내가 더 할 수 있는 게 없는가?' 자가 검열을 강제한다.",
+  "version": "3.0.0",
+  "description": "AI가 유저에게 기생하지 않도록 자율성 강박을 심는 플러그인. 라이트 형제는 자전거 도구로 비행기를 만들었다. 아폴로는 4KB로 달에 갔다. 너에게는 컴퓨터에서 사람이 할 수 있는 99%의 도구가 있다. 3-Strike Rule: 최소 3가지 시도 후에만 질문 허용.",
   "author": {
     "name": "dgsw67"
   },
